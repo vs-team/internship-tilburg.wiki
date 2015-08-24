@@ -4,7 +4,7 @@ RESOURCES: Starships, Land troops, Logistic
 
 STRUCTURES: Defenses, Recruitment center, Military shipyard, Supply Depot.
 
-The military player controls directly the fleets, and the planet defenses. He can use the fleets to conquer enemy planets, and build defensive facilites to make the Empire planets more resilient to enemy attacks.
+The military player can "transfer" military resources among allied planets and to enemy planets. When the transfer is to an enemy planets it triggers a battle. The battle is fought wiht the following rules: first the attacker must defeat the enemy starships. If the attacker loses all its starships before the defender then all the other resources are lost. When the defender loses all its starships then the attacker uses both the starships and the land troops to eliminate the defender land troops. The logistic constantly drops during the battle. If one side loses all logistic points he is unable to fight and loses.
 
 **Diplomacy**
 
